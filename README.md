@@ -40,24 +40,19 @@ An MVC-style REST API with request validation, interactive Swagger documentation
 
 **Technologies:** Node.js, Express, Swagger/OpenAPI, Jest, Supertest.
 
-### In progress: Printo (private)
-A QR-based print-order management concept for campus-area print shops, with student ordering, shop dashboards, and order tracking. Its repository is currently in the foundation and documentation phase; application implementation has not started. The repository is private, so it is not linked here.
-
-**Planned technologies:** Next.js, TypeScript, Supabase/PostgreSQL, Supabase Storage and Realtime, Zod.
-
 ## Technical skills
 
 **Programming languages**  
 <img src="https://skillicons.dev/icons?i=java,js,ts" alt="Java, JavaScript, TypeScript" height="40" />
 
 **Frontend development**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="React, Next.js, Tailwind CSS, HTML, CSS" height="40" />
+<img src="https://skillicons.dev/icons?i=react,html,css" alt="React, HTML, CSS" height="40" />
 
 **Backend development**  
 <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" height="40" />
 
 **Databases**  
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase" alt="PostgreSQL, MySQL, MongoDB, Supabase" height="40" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL, MongoDB" height="40" />
 
 **Tools and platforms**  
 <img src="https://skillicons.dev/icons?i=git,github,docker,aws,prisma" alt="Git, GitHub, Docker, AWS, Prisma" height="40" />
@@ -69,12 +64,15 @@ A QR-based print-order management concept for campus-area print shops, with stud
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manish23092003&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub profile statistics" height="165" />
-  <img src="https://streak-stats.demolab.com?user=manish23092003&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=manish23092003&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub profile statistics" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manish23092003&layout=compact&langs_count=6&hide_border=true&theme=github_dark" alt="Most-used programming languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=manish23092003&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manish23092003&layout=compact&langs_count=6&hide_border=true&theme=github_dark" alt="Most-used programming languages" width="100%" />
 </p>
 
 <p align="center">
